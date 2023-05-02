@@ -11,3 +11,6 @@ The eighth biomes are the High Peak Castle, the Derelect Distillery, and the Shi
 The ninth biomes are the Throne Room and the Lighthouse.
 The tenth biomes are the Astrolab and The Crown.
 The eleventh biome is the Observatory.
+
+
+All from Dead Cells Wiki
